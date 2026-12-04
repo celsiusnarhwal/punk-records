@@ -5,6 +5,33 @@
     "author": "Eiichiro Oda",
     "cover": "https://cdn.myanimelist.net/images/manga/2/253146.jpg",
     "chapters": {
+        "1201": {
+            "title": "Shuri",
+            "groups": {
+                "TCB Scans": [
+                    "https://cdn.onepiecechapters.com/file/CDN-M-A-N/op_1201_00a.png",
+                    "https://cdn.onepiecechapters.com/file/CDN-M-A-N/op_1201_00b.png",
+                    "https://cdn.onepiecechapters.com/file/CDN-M-A-N/op_1201_01a.png",
+                    "https://cdn.onepiecechapters.com/file/CDN-M-A-N/op_1201_01b.png",
+                    "https://cdn.onepiecechapters.com/file/CDN-M-A-N/op_1201_02.png",
+                    "https://cdn.onepiecechapters.com/file/CDN-M-A-N/op_1201_03.png",
+                    "https://cdn.onepiecechapters.com/file/CDN-M-A-N/op_1201_04a.png",
+                    "https://cdn.onepiecechapters.com/file/CDN-M-A-N/op_1201_04b.png",
+                    "https://cdn.onepiecechapters.com/file/CDN-M-A-N/op_1201_05.png",
+                    "https://cdn.onepiecechapters.com/file/CDN-M-A-N/op_1201_06.png",
+                    "https://cdn.onepiecechapters.com/file/CDN-M-A-N/op_1201_07.png",
+                    "https://cdn.onepiecechapters.com/file/CDN-M-A-N/op_1201_08.png",
+                    "https://cdn.onepiecechapters.com/file/CDN-M-A-N/op_1201_09.png",
+                    "https://cdn.onepiecechapters.com/file/CDN-M-A-N/op_1201_10.png",
+                    "https://cdn.onepiecechapters.com/file/CDN-M-A-N/op_1201_11.png",
+                    "https://cdn.onepiecechapters.com/file/CDN-M-A-N/op_1201_12.png",
+                    "https://cdn.onepiecechapters.com/file/CDN-M-A-N/op_1201_13.png",
+                    "https://cdn.onepiecechapters.com/file/CDN-M-A-N/op_1201_14.png",
+                    "https://cdn.onepiecechapters.com/file/CDN-M-A-N/op_1201_15.png"
+                ]
+            },
+            "last_updated": 1796381421
+        },
         "1200": {
             "title": "Lili\u2019s Letter",
             "groups": {
