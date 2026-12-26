@@ -5,6 +5,26 @@
     "author": "Eiichiro Oda",
     "cover": "https://cdn.myanimelist.net/images/manga/2/253146.jpg",
     "chapters": {
+        "1203": {
+            "title": "Heroic Steps",
+            "groups": {
+                "TCB Scans": [
+                    "https://cdn.onepiecechapters.com/file/CDN-M-A-N/op_1203_m_00a.png",
+                    "https://cdn.onepiecechapters.com/file/CDN-M-A-N/op_1203_m_01a.png",
+                    "https://cdn.onepiecechapters.com/file/CDN-M-A-N/op_1203_m_01b.png",
+                    "https://cdn.onepiecechapters.com/file/CDN-M-A-N/op_1203_m_02.png",
+                    "https://cdn.onepiecechapters.com/file/CDN-M-A-N/op_1203_m_03.png",
+                    "https://cdn.onepiecechapters.com/file/CDN-M-A-N/op_1203_m_04.png",
+                    "https://cdn.onepiecechapters.com/file/CDN-M-A-N/op_1203_m_05.png",
+                    "https://cdn.onepiecechapters.com/file/CDN-M-A-N/op_1203_m_06.png",
+                    "https://cdn.onepiecechapters.com/file/CDN-M-A-N/op_1203_m_07.png",
+                    "https://cdn.onepiecechapters.com/file/CDN-M-A-N/op_1203_m_08-09.png",
+                    "https://cdn.onepiecechapters.com/file/CDN-M-A-N/op_1203_m_10-11.png",
+                    "https://cdn.onepiecechapters.com/file/CDN-M-A-N/op_1203_m_12-13.png"
+                ]
+            },
+            "last_updated": 1798300588
+        },
         "1202": {
             "title": "I Want to Live",
             "groups": {
